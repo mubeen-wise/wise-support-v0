@@ -1,0 +1,6 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Phase 2: RAG Architecture. Defines the 'WiseBot' stack: Markdown Chunking, OpenAI Embeddings / Local Vector Store, and a Python-based query interface.",
+  "updatedAt": "2026-02-07T06:45:28.060169300Z",
+  "version": "4"
+}

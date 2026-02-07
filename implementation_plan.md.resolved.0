@@ -1,0 +1,65 @@
+# Research Summary: Wise.live Platform Deep Dive
+
+## 1. Platform Architecture
+- **Core Unit**: The **Institute**. Everything revolves around managing a single institute entity.
+- **Roles**: Owner/Admin, Instructor, Student, Parent.
+- **Key Philosophy**:
+    - **Control**: High-degree of admin oversight (e.g., "All Chats" view, restricting student downloads).
+    - **Flexibility**: Custom terminology (Keywords), White-labeling (Logos/Domains).
+    - **Security**: Masked PII (Phone/Email hidden) in chats.
+
+## 2. Module Breakdown
+
+### A. Courses (The Engine)
+1.  **1-on-1 Courses**:
+    - **Enrollment Modes**: Subscription, Pay-As-You-Go, Packages.
+    - **Scheduling**: Student-led vs Admin-led. Recurring sessions supported.
+    - **Billing**: Flexible (Prepaid/Postpaid).
+2.  **Group Courses**:
+    - **Batch Management**: Fixed schedules for multiple students.
+    - **Content**: Resources (Files, Videos, Tests).
+    - **Fees**: Installment plans supported.
+3.  **Recorded Courses**:
+    - **Drip Content**: Unlock by day/date.
+    - **Course Builder**: Drag-and-drop sections.
+    - **Landing Page**: Built-in sales page editor.
+
+### B. Users (The People)
+4.  **Students**:
+    - **Profile**: Unified view of Courses, Billing (Overdue fees), Attendance stats.
+    - **Parent Access**: Linked accounts for oversight/billing.
+5.  **Instructors**:
+    - **Payouts**: Rate cards (e.g., GBP 25/hr) and Payout approvals.
+    - **Availability**: Global working hours configuration.
+
+### C. Operations (The Workflow)
+6.  **Calendar**:
+    - **Schedule Tab**: Operational view (Who is teaching what/where?).
+    - **Availability Tab**: **Matchmaking Engine** for Admins to find staff for *new* bookings.
+7.  **Chats**:
+    - **Security**: 1:1 Only. Masked contact info.
+    - **Oversight**: "All Chats" view for Owners.
+    - **Features**: Voice notes, Attachments.
+
+### D. Business Intelligence
+8.  **Analytics**:
+    - **Engagement**: Tracks Polls/Tests, not just attendance.
+    - **Operations**: Session Conflict detection.
+9.  **Finance**:
+    - **Ledger**: Tracks Online vs **Offline Payments**.
+    - **Invoices**: Manual generation/editing.
+    - **Payouts**: Instructor payment approval queue.
+
+### E. Configuration
+10. **Settings**:
+    - **Branding**: White-labeling.
+    - **Renaming**: "Keywords" to rename roles (e.g., Tutor -> Mentor).
+    - **Integrations**: Zoom, Stripe, Wise, Razorpay.
+    - **Gamification**: Leaderboard points system.
+
+## 3. Next Steps: Documentation Strategy
+- **Structure**: Create a "Consultant-Grade" Guide.
+- **Format**:
+    - **Getting Started**: Quick wins.
+    - **Core Modules**: Deep dives (Courses/Users).
+    - **Reference**: Settings glossary.

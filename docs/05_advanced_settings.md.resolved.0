@@ -1,0 +1,36 @@
+# Unit 5: Advanced Settings & Configuration
+
+## 5.1 Roles & Permissions
+You can control exactly what your staff members can see and do within the institute.
+
+1.  Navigate to **Settings -> Team -> Roles**.
+2.  **Default Roles**: The system comes with "Admin", "Instructor", and "Staff".
+3.  **Custom Permissions**: Click **Edit** on a role to toggle specific access rights, such as:
+    *   *View Financial Data* (Often disabled for tutors).
+    *   *Edit Schedules*.
+    *   *Manage Users*.
+
+## 5.2 Terminology (Keywords)
+Wise allows you to rename core platform terms to match your business model.
+*   *Example*: Rename "Instructor" to "Mentor" or "Coach".
+*   *Example*: Rename "Course" to "Module" or "Program".
+
+1.  Navigate to **Settings -> General -> Keywords**.
+2.  Find the term you want to change (e.g., "Student").
+3.  Enter your singular and plural replacements (e.g., "Learner", "Learners").
+4.  **Save**. The interface will update globally to reflect your new terminology.
+
+---
+
+## 5.3 Integrations
+Connect external tools to streamline operations.
+
+### A. Video Conferencing
+1.  Navigate to **Settings -> Live Sessions**.
+2.  **Providers**: Connect **Zoom** or use the built-in **Lessonspace**.
+3.  **Automation**: Enable "Auto-record sessions" to ensure every class is saved to the cloud automatically.
+
+### B. Webhooks (Developer Access)
+For advanced automation (e.g., syncing data to Salesforce or HubSpot).
+1.  Navigate to **Settings -> Developer Settings**.
+2.  **Add Webhook**: Enter your endpoint URL and select the event triggers (e.g., `student.created`, `payment.received`).

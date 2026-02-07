@@ -1,0 +1,48 @@
+# Unit 1: Foundations - Escaping the Admin Chaos
+
+## 1.1 Welcome to the "All-in-One" Era
+If you are reading this, you likely hit the **"Spreadsheet Ceiling"**. You have too many students to track on Excel, too many invoices to send manually, and too many "Where is the Zoom link?" WhatsApp messages.
+
+**Wise.live** is not just software; it is your **Operating System**. It replaces your "Franken-stack" (Zoom + Excel + Calendly + WhatsApp + Stripe) with a single, unified command center.
+
+### The Core Concept: The "Institute"
+On Wise, your business is an **Institute**.
+*   **You are the Owner**: You see everything (Money, Chats, Schedules).
+*   **Your Tutors are Staff**: They see only their schedules and students.
+*   **Your Students are Users**: They have a clean dashboard to learn, not admin chaos.
+
+---
+
+## 1.2 Quick Wins: Look Professional in 10 Minutes
+Before we build courses, let's make the platform look like *your* business.
+
+### A. Branding (White-Labeling)
+*   **Why**: Trust. Parents pay faster when the portal looks like a premium institution, not a generic tool.
+*   **How**:
+    1.  Go to **Settings -> Branding**.
+    2.  **Logo**: Upload your transparent PNG. This replaces the "Wise" logo everywhere.
+    3.  **Colors**: Set your primary brand color. The buttons and headers will instantly adapt.
+    4.  **Favicon**: Don't forget the browser tab icon!
+
+### B. Custom Domain
+*   **Why**: `learning.my-academy.com` looks 10x more professional than `wise.live/institutes/123`.
+*   **How**:
+    1.  Go to **Settings -> Domain**.
+    2.  Enter your subdomain (e.g., `portal` or `learn`).
+    3.  Follow the DNS instructions (CNAME record) to link it to your website.
+
+> [!TIP]
+> **The "Trust" Factor**: Case studies show that custom branding increases successful student sign-ups by making your business look larger and more established than it might actually be.
+
+---
+
+## 1.3 The Money Pipeline (Gateways)
+*   **Why**: Stop chasing parents. If you want to use "Auto-Pay" and sleeping-well-at-night features, you need a gateway.
+*   **How**:
+    1.  Go to **Settings -> Finance**.
+    2.  **Select Gateway**: Stripe (Recommended for UK/US/EU), Wise, or Razorpay.
+    3.  **Connect**: Log in to your merchant account to authorize.
+    4.  **Currency**: Ensure your default currency matches your bank account.
+
+**You are now ready for business.** 
+Next, let's build your **Academic Engine** by adding Users and Courses.
